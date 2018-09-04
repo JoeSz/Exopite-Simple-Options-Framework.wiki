@@ -17,7 +17,47 @@
 
 #### Main Menu
 
+```php
+$config_main_menu = array(
+	// Required, menu or metabox
+	'type'            => 'menu',
+	// Required, meta box id, unique per page, to save: get_option( id )
+	'id'              => 'plugin_name_options',
+	// //The Menu Title in Wp Admin
+	'menu_title'      => __( 'Plugin', 'text-domain' ),
+	// Required for submenu
+	'submenu'         => true,
+	//The name of this page
+	'title'           => __( 'Plugin Settings', 'text-domain' ),
+	// The capability needed to view the page
+	'capability'      => 'manage_options',
+	// plugin_basename required to add plugin action links
+	'plugin_basename' => plugin_basename( plugin_dir_path( __DIR__ ) . 'plugin-name.php' ),
+	// Settings Link in Plugin Action Links  allowed options: TRUE | FALSE | ARRAY 
+	'settings_link'   => array(
+		array(
+			'text' => __( 'My 1st Link', 'text-domain' ),
+			'url'  => 'https://google.com/',
+			'type' => 'external',
+		),
+		array(
+			'text' => __( 'Settings', 'text-domain' ),
+			'type' => 'default',
+		),
+		array(
+			'text' => __( 'My File Link', 'text-domain' ),
+			'url'  => 'plugin_base_name.php',
+			'type' => 'file',
+		),
 
+	),
+	// dashicons id or url to icon
+	// https://developer.wordpress.org/resource/dashicons/
+	'icon'            => 'dashicons-performance',
+	// For sub menu, we can define parent menu slug
+	'parent'          => 'plugins.php'
+);
+```
 
 #### Sub Menu
 
