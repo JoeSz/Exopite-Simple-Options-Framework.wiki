@@ -8,7 +8,7 @@ Menu | Meta
 
 ### Menu
 
-1. How to Create Menu
+1. How to Create Menu(#how-to--create-menu)
 1. Default options while create menu
 
 **How to Create Menu**
