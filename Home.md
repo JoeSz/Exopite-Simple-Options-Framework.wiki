@@ -3,15 +3,15 @@
 > Documentation is still in progress, we will be putting in the guide here. Not necessarily be arranged yet
 
 ## Types of items this framework helps in creating
-Menu | Meta
+Menu(#menu) | Metabox(#metabox)
 
 
-### Menu
+##  Menu
 
 1. [How to Create Menu](#how-to-create-menu)
 1. Default options while create menu
 
-**How to Create Menu**
+### How to Create Menu
 
 ```php
 /**
@@ -31,7 +31,7 @@ $config_submenu = array(
 );
 ```
 
-**Default options for menu creation:**
+### Default options for menu creation:
 ```php
 $default = array(
 	'menu'          => 'plugins.php',
@@ -46,3 +46,5 @@ $default = array(
 ```
 available filter to override: `'exopite_sof_filter_config_default_menu_array'`
 
+
+##  Metabox
