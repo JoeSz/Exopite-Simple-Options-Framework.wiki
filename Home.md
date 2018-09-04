@@ -26,7 +26,7 @@ $config_main_menu = array(
 	// //The Menu Title in Wp Admin
 	'menu_title'      => __( 'Plugin', 'text-domain' ),
 	// Required for submenu
-	'submenu'         => true,
+	'submenu'         => false,
 	//The name of this page
 	'title'           => __( 'Plugin Settings', 'text-domain' ),
 	// The capability needed to view the page
@@ -54,8 +54,6 @@ $config_main_menu = array(
 	// dashicons id or url to icon
 	// https://developer.wordpress.org/resource/dashicons/
 	'icon'            => 'dashicons-performance',
-	// For sub menu, we can define parent menu slug
-	'parent'          => 'plugins.php'
 );
 ```
 
