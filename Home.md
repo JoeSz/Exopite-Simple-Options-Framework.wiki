@@ -3,7 +3,7 @@
 > Documentation is still in progress, we will be putting in the guide here. Not necessarily be arranged yet
 
 ## Types of items this framework helps in creating
-Menu(#menu) | Metabox(#metabox)
+[Menu](#menu) | [Metabox](#metabox)
 
 
 ##  Menu
